@@ -1,0 +1,216 @@
+
+body {
+    background-color: rgb(224, 225, 222);
+    padding: 150px;
+}
+
+.intlaysix {
+    width: 350px;
+    height: 350px;
+    padding: 50px;
+    border-radius: 25px;
+    background-color: rgb(6, 20, 98);
+    color: rgb(224, 225, 222);
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    font-family: "alte-haas-grotesk-bold", serif;
+    z-index: -7;
+}
+
+.intlayfive {
+    width: 300px;
+    height: 300px;
+    padding: 50px;
+    border-radius: 25px;
+    background-color: rgb(6, 20, 98);
+    color: rgb(224, 225, 222);
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    font-family: "alte-haas-grotesk-bold", serif;
+    z-index: -6;
+}
+
+.intlayfour {
+    width: 250px;
+    height: 250px;
+    padding: 50px;
+    border-radius: 25px;
+    background-color: rgb(185, 183, 164);
+    color: rgb(224, 225, 222);
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    font-family: "alte-haas-grotesk-bold", serif;
+    z-index: -5;
+}
+
+.intlaythree {
+    width: 200px;
+    height: 200px;
+    padding: 50px;
+    border-radius: 25px;
+    background-color: rgb(6, 20, 98);
+    color: rgb(224, 225, 222);
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    font-family: "alte-haas-grotesk-bold", serif;
+    z-index: -3;
+}
+
+.intlaytwo {
+    width: 150px;
+    height: 150px;
+    padding: 50px;
+    border-radius: 25px;
+    background-color: rgb(185, 183, 164);
+    color: rgb(224, 225, 222);
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    font-family: "alte-haas-grotesk-bold", serif;
+    z-index: -1;
+}
+
+.intlayone {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    border-radius: 25px;
+    background-color: rgb(6, 20, 98);
+    text-align: center;
+    color: rgb(224, 225, 222);
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    font-family: "alte-haas-grotesk-bold", serif;
+    z-index: 2;
+    }
+
+.box {
+    position: fixed;
+    left: 500px;
+    top: 25%;
+    transition: left 0.25s ease, top 0.25s ease;
+}
+
+.box2 {
+    position: fixed;
+    left: 500px;
+    top: 25%;
+    transition: left 0.25s ease, top 0.25s ease;
+}
+
+.box3 {
+    position: fixed;
+    left: 500px;
+    top: 25%;
+    transition: left 0.25s ease, top 0.25s ease;
+}
+
+.box4 {
+    position: fixed;
+    left: 500px;
+    top: 25%;
+    transition: left 0.25s ease, top 0.25s ease;
+}
+
+.box5 {
+    position: fixed;
+    left: 500px;
+    top: 25%;
+    transition: left 0.25s ease, top 0.25s ease;
+}
+
+.box6 {
+    position: fixed;
+    left: 500px;
+    top: 25%;
+    transition: left 0.25s ease, top 0.25s ease;
+}
+
+
+.box7 {
+    position: fixed;
+    left: 500px;
+    top: 25%;
+    width: 400px;
+    height: 400px;
+    padding: 50px;
+    border-radius: 25px;
+    background-color: rgb(6, 20, 98);
+    color: rgb(224, 225, 222);
+    justify-content: center; 
+    align-items: center;
+    z-index: -8;
+    font-family: "alte-haas-grotesk-bold", serif;
+    text-align: center;
+
+}
+
+/* body {
+    background-color: rgb(224 225	222);
+    padding: 150px;
+}
+
+.intlayone {
+    width: 300px;
+    border-radius: 25px;
+    height: 300px;
+    padding: 50px;
+    background-color: rgb(185	183	164);
+    text-align: center;
+    font-family: "alte-haas-grotesk-bold";
+
+}
+
+.intlaytwo {
+    width: 300px;
+    border-radius: 25px;
+    height: 300px;
+    padding: 50px;
+    background-color: rgb(6, 20, 98);
+    text-align: center;
+    font-family: "alte-haas-grotesk-bold";
+
+}
+
+.box {
+  position: fixed;      
+  left: 100px;            
+  top: 100px;
+  transition: left 0.25s ease, top 0.25s ease; 
+} */
+
+/* 
+button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 4rem;
+  width: 10rem;
+  font-size: 1.5rem;
+  border-radius: 5px;
+  border: none;
+  box-shadow: 1px 1px 5px black;
+  background-color: white;
+}
+
+#runawayBtn1 {
+    font-family: "Alte Haas Grotesk Bold", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    width: 300px;
+    border-radius: 25px;
+    height: 300px;
+    padding: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(	185	183	164);
+    text-align: center;
+    
+} */

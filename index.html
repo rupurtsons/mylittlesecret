@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shhhhh dont look</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    @font-face {
+      font-family: "alte-haas-grotesk-bold";
+      src: url("alte-haas-grotesk.bold.ttf");
+    }
+
+    @font-face {
+      font-family: "alte-haas-grotesk";
+      src: url("alte-haas-grotesk.regular.ttf");
+    }
+  </style>
+</head>
+
+<body>
+    <div id="box1" class="box intlayone"><span> if you catch me ill tell you my secret...</span></div>
+    <div id="box2" class="box intlaytwo"> <span>STOP IT IM SHY</span></div>
+    <div id="box3" class="box intlaythree"> <span>wait can you stop lol</span></div>
+    <div id="box4" class="box intlayfour"> <span>CAN U STOP</span></div>
+    <div id="box5" class="box intlayfive"> <span>hey... go AWAY</span></div>
+    <div id="box6" class="box intlaysix"> <span>STOPP</span></div>
+    <div id="box5" class="box intlayfive"><span> if you catch me ill tell you my secret...</span></div>
+    <div id="box4" class="box intlayfour"> <span>STOP IT IM SHY</span></div>
+    <div id="box3" class="box intlaythree"> <span>wait can you stop lol</span></div>
+    <div id="box2" class="box intlaytwo"> <span>CAN U STOP</span></div>
+    <div id="box1" class="box intlayone"> <span>hey... go AWAY</span></div>
+
+<script src="running.js"></script>
+
+
+<div class="box7"> youre my secret hehe<video id="videoElement" width="600" height="600" autoplay class="box7"></video></div>
+
+<script>
+  var video = document.querySelector("#videoElement");
+
+  if (navigator.mediaDevices.getUserMedia) {
+    navigator.mediaDevices.getUserMedia({ video: true })
+      .then(function (stream) {
+        video.srcObject = stream;
+      })
+      .catch(function (error) {
+        console.log("Something went wrong!", error);
+      });
+  }
+</script>
+</body>
+</html>
